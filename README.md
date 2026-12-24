@@ -103,4 +103,4 @@ This project is open source and free to use.
 
 ---
 
-*Digging deep into the WWW for the sharpest tools. Open-Source Spirit — Powered by Tux & Linux.*
+*Digging deep into the WWW for the sharpest tools. Open-Source Spirit — Powered by opensource.*

@@ -90,7 +90,7 @@ The site is deployed via GitHub Pages. Any push to `main` updates the live site 
 
 ## 👤 Author
 
-**Raj Gautam**
+**Raj Gautam** (rg1234)
 
 - GitHub: [@Rg100152](https://github.com/Rg100152)
 - Email: graj13099@gmail.com

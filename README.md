@@ -40,6 +40,39 @@
 - **Responsive glassmorphic table** with hover accents.
 - **5-color palette**: Yellow, Red, Pink, White, Royal Blue.
 
+## 🔄 Working Flow (DFD)
+
+```mermaid
+flowchart TD
+    U[User Browser] -->|opens| P[index.html]
+    P --> D[data.js: 500 entries]
+    P --> S[script.js]
+    S --> F[Filter by category / search]
+    F --> T[Render table rows]
+    U -->|types query| I[Search input]
+    I --> N[Name-only toggle check]
+    N -->|name only| M[Match name + URL prefix first]
+    N -->|full search| X[Match name, URL, category, use-case]
+    M --> A[Auto-suggest dropdown: top 7]
+    X --> A
+    A -->|select| R[Scroll to row + flash highlight]
+    U -->|click Copy| C[Clipboard: URL copied + toast]
+    U -->|click Visit| V[Open website in new tab]
+    U -->|theme toggle| TH[Switch dark/light mode]
+    U -->|Random Tool| RT[Pick random entry + open]
+```
+
+**Data flow summary:**
+
+1. Browser loads `index.html`, `style.css`, `script.js`, and `data.js` (500 entries).
+2. `script.js` reads `websitesData` and renders the table + category pills.
+3. User types in the search box → `matches()` filters entries (name-only or full search).
+4. `getSuggestions()` builds a top-7 auto-suggest list with prefix priority.
+5. Selecting a suggestion scrolls to and highlights the matching table row.
+6. Copy button writes the URL to the clipboard and shows a "Copied!" toast.
+7. Visit button opens the tool's URL in a new tab.
+8. Theme toggle switches `data-theme` and persists in `localStorage`.
+
 ## 🛠️ Tech Stack
 
 | Layer | Technology |

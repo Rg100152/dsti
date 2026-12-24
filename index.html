@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DSTI — Dig Site Tux Img | 500 Image Tools Directory</title>
+  <meta name="description" content="Dig Site Tux Img (DSTI): a fast, stylish mega-directory of 500 essential image, AI art, editing, 3D, and dark-web aesthetic websites." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar__brand">
+      <img class="navbar__logo" src="logo.png" alt="DSTI logo" width="34" height="34" />
+      <span class="navbar__name">DSTI</span>
+      <span class="navbar__sub">Dig Site Tux Img</span>
+    </div>
+    <div class="navbar__right">
+      <span class="badge badge--indexed">500 Sites Indexed</span>
+      <button id="randomBtn" class="btn btn--primary" type="button">Random Tool 🎲</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="hero__title">Dig The Web For Image Tools :)</h1>
+      <p class="hero__sub">Dig Site Tux Img (DSTI) is a fast, stylish, and curated mega-directory of 500 essential image, AI art, editing, 3D, and dark-web aesthetic websites.</p>
+      <div class="search-capsule">
+        <span class="search-capsule__icon" aria-hidden="true">🔍</span>
+        <input id="search" type="search" placeholder="Type a website name or keyword (e.g., Photopea, Remove, 4K, AI)..." autocomplete="off" />
+        <button id="clearBtn" class="btn btn--clear" type="button" aria-label="Clear search">×</button>
+        <button id="digBtn" class="btn btn--dig" type="button">Dig Now!</button>
+      </div>
+      <div class="filter-toggle">
+        <label class="filter-toggle__label">
+          <input id="nameOnlyToggle" type="checkbox" checked />
+          <span>Filter by Name Only</span>
+        </label>
+      </div>
+      <div id="suggest" class="suggest" aria-live="polite"></div>
+      <div id="categories" class="pill-row"></div>
+      <p class="status-line">Showing <span class="status-line__num">500</span> of <span class="status-line__num">500</span> verified tools. Click any copy icon to grab the URL.</p>
+    </section>
+
+    <section class="table-card">
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Website &amp; Direct URL</th>
+              <th>Category</th>
+              <th>Website Use / Function</th>
+              <th>Status &amp; Action</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <aside class="theme-dock" aria-label="Theme switcher">
+    <button class="theme-dock__btn" data-theme="light" type="button">☀️ Light</button>
+    <button class="theme-dock__btn" data-theme="dark" type="button">🌙 Dark</button>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

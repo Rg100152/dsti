@@ -123,7 +123,7 @@ The site is deployed via GitHub Pages. Any push to `main` updates the live site 
 
 ## 👤 Author
 
-**Raj Gautam** (rg1234)
+**Raj Gautam** (hacker001)
 
 - GitHub: [@Rg100152](https://github.com/Rg100152)
 - Email: graj13099@gmail.com

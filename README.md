@@ -1,5 +1,13 @@
 # Dig Site Tux Img (DSTI)
 
+<p align="center">
+  <img src="logo.png" alt="DSTI Logo" width="96" />
+</p>
+
+<p align="center">
+  <img src="screenshot.png" alt="DSTI Screenshot" width="100%" />
+</p>
+
 > A fast, curated mega-directory of 500 essential image, AI art, photo editing, 3D asset, and dark-web aesthetic websites. Built with zero external API dependencies.
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-rg100152.github.io%2Fdsti-2563EB?style=for-the-badge)](https://rg100152.github.io/dsti/)

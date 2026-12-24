@@ -1,36 +1,38 @@
-# Dig Site Tux Img (DSTI) — Image Tools & Visual Resources Directory
+```
+@@@#**+++++++- .+*+++=++=:     .=========-       Rg100152@pop-os
+@@@#**+++++++=:++*##****=:.    -=========-       --------------------------------------------------
+@@@#**+++++++*=+-::-+*+-:.     -=========-       Status: ........................ 🟢 Running (stable)
+@@@#***++++++***+-:=*+..-:. .. :========--       OS: ......................... Pop!_OS 24.04 LTS (COSMIC)
+@@@#******++*+*******=.:==-::. =========--       Developer: ................................ Raj Gautam
+@@@##******++********=:.=+=-..-+========--       Host: ........................ Jaunpur, UP, India (local)
+@@@###***********+===:.:=*++==++===+******       Kernel: .................. Full-Stack Dev & Ethical Hacker
+@@@#*#*********++:-=-:=+-**#%%#**+-=%%%%%%       Environment: .................... Geany Editor, Linux CLI
+@@@#**********#=-==+==*+.::+##%#**+.#%%%%%       Tools: ..................... Git, GitHub CLI, Cloudflare
+@@@#*****###%%%+ :--:=*+...+####+=+:*%%#%%       Languages.Programming: ... Python, JavaScript, HTML5, CSS3
+@@@#######%%%%%%+.:-:-*+.:-*###+-:..+####%       Languages.Real: .......................... English, Hindi
+@@@#####**####%##*..=+++-:-*#*==++=+*+***#       Focus: ............. Web Tools, Security, Open-Source AI
+@@@%#***+*******##+-.-=-+*+===+==+++++*+**       Project.Active: ............. Dig Site Tux Img (DSTI)
+@@@#*+*+++*+++++##*+=++*##+=++*++*=++-++*+       Live.Website: ........... https://github.io
+@@@#***++*++****##*+***#++++*+*#*#=+*:-++*       - Contact ------------------------------------------------
+@@@#+**+++++*****##*####*++*#**%%#==+ .==-       Timezone: ................................ IST (UTC+5:30)
+@@@#++*+++*+*****##**###%++#####%#---.--::       Email: ............................. graj13099@gmail.com
+@@@*++*++*******###**####++#####%#-.--....       GitHub: ............................ https://github.com
+@@@*++++**********###*###+*####%#*: :--=--       Instagram: ................................ @linux.userraj
+@@@*++=++*******#**#**###+*######+       .       - Project Stats (DSTI) -----------------------------------
+@@@*===-+*****##***#****#*#######=               Indexed.Sites: ........ 500 Image & Dark-Web Aesthetic Tools
+@@@*===-+******####****##*###*##+:.::.....       Features: ..... Live Typing Name Filter | Auto-Suggest UI
+@@@*==--+++****##*****###**#*##+-:               Theme.Palette: ..... Yellow, Red, Pink, White & Royal Blue
+@@@*==-:=++++******#**####=+##+===:              
+                                                 // Digging deep into the WWW for the sharpest tools.
+                                                 // Open-Source Spirit — Powered by Tux & Linux.
+```
 
-DSTI is a fast, single-page, static web directory of 500 essential image, AI art, editing, 3D, and dark-web aesthetic tools. No backend and no external API dependencies. It runs in any modern browser.
+---
 
-## Features
+### 🐧 About Dig Site Tux Img (DSTI)
 
-- 500 real image tools across 10 categories.
-- Live search with name-only filter toggle and prefix matching.
-- Auto-suggest dropdown (top 7) with keyboard navigation.
-- One-click copy of any URL with a "Copied!" toast.
-- Dark mode by default with a light mode toggle.
-- Random tool button and category pills.
-- Inline logo and favicon.
+**Dig Site Tux Img (DSTI)** is a fast, curated mega-directory of **500 essential image, AI art, photo editing, 3D asset, and dark-web aesthetic websites**—built with zero external API dependencies.
 
-## Tech Stack
-
-- HTML5
-- CSS3 (vanilla, no framework)
-- Vanilla JavaScript (no libraries)
-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono
-
-## How to Run
-
-Open `index.html` in any modern browser. No build step and no server required.
-
-## Project Structure
-
-- `index.html` — page shell and layout
-- `style.css` — styling and themes
-- `script.js` — search, filters, and interactions
-- `data.js` — 500 website entries
-- `logo.png` — brand logo and favicon
-
-## License
-
-MIT
+* **🌐 Live Deployed Site:** [https://github.io](https://github.io)
+* **🔍 Smart Name Typing Filter:** Instant live search with real-time auto-suggest dropdown and yellow keyword highlighting.
+* **🎨 High-Contrast UI:** Sleek Dark/Light theme switcher styled in **Yellow, Red, Pink, White, and Royal Blue**.

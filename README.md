@@ -9,6 +9,12 @@
 </p>
 
 <p align="center">
+  <a href="https://rg100152.github.io/dsti/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Site-Click%20Here-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Site" />
+  </a>
+</p>
+
+<p align="center">
   <img src="screenshot.png" alt="DSTI Screenshot" width="100%" />
 </p>
 

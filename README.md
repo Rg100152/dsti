@@ -1,6 +1,10 @@
 # Dig Site Tux Img (DSTI)
 
 <p align="center">
+  <img src="banner.png" alt="DSTI Banner" width="100%" />
+</p>
+
+<p align="center">
   <img src="logo.png" alt="DSTI Logo" width="96" />
 </p>
 
